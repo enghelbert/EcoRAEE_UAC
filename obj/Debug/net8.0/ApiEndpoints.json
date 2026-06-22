@@ -1,0 +1,308 @@
+[
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.Campa\u00F1asController",
+    "Method": "Get",
+    "RelativePath": "api/Campa\u00F1as",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.Campa\u00F1asController",
+    "Method": "Post",
+    "RelativePath": "api/Campa\u00F1as",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "campa\u00F1a",
+        "Type": "EcoRAEE.API.Models.Campa\u00F1a",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.Campa\u00F1asController",
+    "Method": "GetById",
+    "RelativePath": "api/Campa\u00F1as/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.Campa\u00F1asController",
+    "Method": "Put",
+    "RelativePath": "api/Campa\u00F1as/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "campa\u00F1a",
+        "Type": "EcoRAEE.API.Models.Campa\u00F1a",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.Campa\u00F1asController",
+    "Method": "Delete",
+    "RelativePath": "api/Campa\u00F1as/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.MaterialEducativoController",
+    "Method": "Get",
+    "RelativePath": "api/MaterialEducativo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tipo",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.MaterialEducativoController",
+    "Method": "Post",
+    "RelativePath": "api/MaterialEducativo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "material",
+        "Type": "EcoRAEE.API.Models.MaterialEducativo",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.MaterialEducativoController",
+    "Method": "GetById",
+    "RelativePath": "api/MaterialEducativo/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.MaterialEducativoController",
+    "Method": "Delete",
+    "RelativePath": "api/MaterialEducativo/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.ParticipantesController",
+    "Method": "Get",
+    "RelativePath": "api/Participantes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "campa\u00F1aId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.ParticipantesController",
+    "Method": "Post",
+    "RelativePath": "api/Participantes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "participante",
+        "Type": "EcoRAEE.API.Models.Participante",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.ParticipantesController",
+    "Method": "GetById",
+    "RelativePath": "api/Participantes/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.ParticipantesController",
+    "Method": "Delete",
+    "RelativePath": "api/Participantes/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.RecoleccionRAEEController",
+    "Method": "Get",
+    "RelativePath": "api/RecoleccionRAEE",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "campa\u00F1aId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.RecoleccionRAEEController",
+    "Method": "Post",
+    "RelativePath": "api/RecoleccionRAEE",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "recoleccion",
+        "Type": "EcoRAEE.API.Models.RecoleccionRAEE",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.RecoleccionRAEEController",
+    "Method": "Delete",
+    "RelativePath": "api/RecoleccionRAEE/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.ReportesController",
+    "Method": "IndicadoresImpacto",
+    "RelativePath": "api/Reportes/indicadores-impacto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.ReportesController",
+    "Method": "ParticipantesPorCampa\u00F1a",
+    "RelativePath": "api/Reportes/participantes-por-campa\u00F1a",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.ReportesController",
+    "Method": "RAEERecolectados",
+    "RelativePath": "api/Reportes/raee-recolectados",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoRAEE.API.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[EcoRAEE.API.WeatherForecast, EcoRAEE.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
